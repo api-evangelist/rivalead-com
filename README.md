@@ -1,4 +1,4 @@
-# Rivalead (no account)
+# Rivalead
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,158 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Rivalead (no account) is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://rivalead.com/
+Rivalead is a competitor monitoring and alerts service that tracks competitor pricing pages, product launches, changelogs, positioning, ads, hiring and news signals daily, and delivers the changes that matter to Slack, email briefs, live sales battlecards and positioning maps. The service is free for every account. For developers and AI agents it publishes a public market data API for SaaS pricing history and changes, a remote MCP server (a free no-auth endpoint and an OAuth-secured workspace endpoint), an agent skill, signed webhooks and llms.txt indexes.
+
+**Areas:** Company · Competitive Intelligence · Competitor Monitoring · Pricing Intelligence · Market Research · Sales Enablement · MCP · AI Agents
+
+## Rivalead on APIs.io
+
+Everything profiled for Rivalead is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rivalead-com/](https://apis.io/providers/rivalead-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Rivalead Workspace MCP Server](https://apis.io/apis/rivalead-com/mcp-server/) — Remote Streamable HTTP MCP server for a Rivalead workspace, authorized with OAuth (PKCE) for interactive clients or a personal access token sent as a bearer…
+- [Rivalead Changes API](https://apis.io/apis/rivalead-com/rivalead-com-changes-api/) — The Changes API from Rivalead, for changes.
+- [Rivalead Compare API](https://apis.io/apis/rivalead-com/rivalead-com-compare-api/) — The Compare API from Rivalead, for compare.
+- [Rivalead Pricing History API](https://apis.io/apis/rivalead-com/rivalead-com-pricing-history-api/) — The Pricing History API from Rivalead, for pricing history.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Rivalead Agentic Access](https://apis.io/agentic-access/rivalead-com/rivalead-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [ChangeFeed](https://apis.io/schemas/rivalead-com/rivalead-com-change-feed/)
+- [CompanyPricingHistory](https://apis.io/schemas/rivalead-com/rivalead-com-company-pricing-history/)
+- [MarketChange](https://apis.io/schemas/rivalead-com/rivalead-com-market-change/)
+- [PricingComparison](https://apis.io/schemas/rivalead-com/rivalead-com-pricing-comparison/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rivalead Com Context](https://apis.io/jsonld/rivalead-com/rivalead-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Rivalead Openapi Overlay](https://apis.io/overlays/rivalead-com/rivalead-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Rivalead API Rules](https://apis.io/rules/rivalead-com/rivalead-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Rivalead Authentication](https://apis.io/security/rivalead-com/rivalead-com-authentication/)
+- [Rivalead Domain Security](https://apis.io/security/rivalead-com/rivalead-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Rivalead Scopes](https://apis.io/scopes/rivalead-com/rivalead-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Rivalead Plans Pricing](https://apis.io/plans/rivalead-com/rivalead-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Rivalead Rate Limits](https://apis.io/rate-limits/rivalead-com/rivalead-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://rivalead.com/)
+- [Documentation](https://rivalead.com/guides)
+- [Getting started](https://rivalead.com/guides/getting-started-with-rivalead)
+- [Pricing](https://rivalead.com/pricing-history)
+- [Sign up](https://rivalead.com/app/onboarding)
+- [Security](https://rivalead.com/security)
+- [Terms of service](https://rivalead.com/terms)
+- [Privacy policy](https://rivalead.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 59.3** — strong · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.7 |
+| Developer ergonomics | 48.1 |
+| Access clarity | 51.5 |
+
+**Agent readiness 54.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 33.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rivalead-com/](https://apis.io/providers/rivalead-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rivalead: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rivalead-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
